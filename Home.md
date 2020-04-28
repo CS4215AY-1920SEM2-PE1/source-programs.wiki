@@ -1,1 +1,2 @@
-Welcome to the source-programs wiki!
+* [Partial Evaluator](https://github.com/CS4215AY-1920SEM2-PE1/source-programs/wiki/Partial-Evaluator)
+* [Partial Evaluator Parse Tree Structuring](https://github.com/CS4215AY-1920SEM2-PE1/source-programs/wiki/Partial-Evaluator-Parse-Tree-Structuring)
